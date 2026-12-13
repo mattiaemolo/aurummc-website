@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/social.png" alt="AurumMC — Website, Store & Dashboard banner" width="100%">
+  <img src="assets/hero.webp" alt="Screenshot of the AurumMC home page in a browser window, aurummc.it" width="100%">
 </p>
 
 # AurumMC — Website, Store & Dashboard
@@ -34,9 +34,9 @@ Linking happens in two steps. An in-game code is entered in Discord with /link, 
 
 ## Previews
 
-![AurumMC home page](previews/cover.webp)
+![Screenshot of the AurumMC store page, VIP rank comparison](previews/store.webp)
 
-![AurumMC wiki](previews/gallery-1.webp)
+![Screenshot of the AurumMC wiki start page](previews/wiki.webp)
 
 Live site: https://aurummc.it
 
